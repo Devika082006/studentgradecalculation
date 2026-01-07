@@ -1,0 +1,1 @@
+Student Grade Calculation is a simple application that calculates a student’s total marks, average, grade, and pass/fail status based on the entered subject marks. This project is developed to understand basic programming concepts such as conditional statements, loops, arithmetic operations, and user input handling.”
